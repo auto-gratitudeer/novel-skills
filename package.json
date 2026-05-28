@@ -1,0 +1,6 @@
+{
+  "name": "novel-skills",
+  "version": "1.0.0",
+  "description": "AI 小说撰写质量保障流水线技能组合",
+  "skills": ["novel", "novel-analyze", "novel-outline", "novel-write", "novel-review"]
+}
